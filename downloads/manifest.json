@@ -1,0 +1,33 @@
+{
+  "tag_name": "v2.0.0",
+  "name": "大云的百宝箱 v2.0.0",
+  "published_at": "2026-12-11T14:51:48Z",
+  "html_url": "https://github.com/dayun25/playbox/releases/tag/v2.0.0",
+  "body": "## 大云的百宝箱 v2.0.0\n\n- 国内多源加速下载页与在线体验版：https://dayun25.github.io/charades-miniprogram/\n- 内置「比划词卡」（8,001 个规范词条 · 横屏体感翻转 · 跨 5 局防相似冷却）与「全能通用计分板」（2~12 人划账、一键结账、局域网/云同步）\n- Android 手机直接下载附件 `DayunPlaybox-Android.apk` 即可离线安装体验",
+  "assets": [
+    {
+      "name": "DayunPlaybox-Android.apk",
+      "size": 3013891,
+      "mirror_url": "./downloads/DayunPlaybox-Android.apk",
+      "mirror_urls": [
+        "https://ghfast.top/https://github.com/dayun25/playbox/releases/download/v2.0.0/DayunPlaybox-Android.apk",
+        "https://gh-proxy.com/https://github.com/dayun25/playbox/releases/download/v2.0.0/DayunPlaybox-Android.apk"
+      ],
+      "browser_download_url": "https://github.com/dayun25/playbox/releases/download/v2.0.0/DayunPlaybox-Android.apk",
+      "digest": "sha256:dbc412ab8b414548e565b29e71324caea26a023171684ed320aaad16966c1a71",
+      "download_count": 31
+    },
+    {
+      "name": "DayunPlaybox-MP-Weixin.zip",
+      "size": 232041,
+      "mirror_url": "./downloads/DayunPlaybox-MP-Weixin.zip",
+      "mirror_urls": [
+        "https://ghfast.top/https://github.com/dayun25/playbox/releases/download/v2.0.0/DayunPlaybox-MP-Weixin.zip",
+        "https://gh-proxy.com/https://github.com/dayun25/playbox/releases/download/v2.0.0/DayunPlaybox-MP-Weixin.zip"
+      ],
+      "browser_download_url": "https://github.com/dayun25/playbox/releases/download/v2.0.0/DayunPlaybox-MP-Weixin.zip",
+      "digest": "sha256:4ad637505f06d7fec0fd153dfbdb24804082173a6d571697e3e4da4aa08d13c8",
+      "download_count": 26
+    }
+  ]
+}
